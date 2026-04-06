@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dept program</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-of-program">
+
+        <div class="first-column-of-dept">
+            <div class="content-of-icon">
+                <h1 class="name-of-pro">ديوني</h1>
+                <button class="add"> + دين جديد  </button>
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <div class="content-of-dept">
+                <div class="dept-for-me">
+                    <div class="name-of-first-cart">
+                        <h3>الديون لي</h3>
+                        <p class="persons-1 lend" onclick="allpeople('lend')">الاشخاص</p>
+                    </div>
+                    <div class="btn-add">
+                        <p class="amount">المبلغ</p>
+                        <span class="amount-for"></span>
+                    </div>
+                </div>
+
+                <div class="dept-on-me">
+                    <div class="name-of-second-cart">
+                        <h3>الديون علي</h3>
+                        <p class="persons-2 borrw" onclick="allpeople('borrw')">الاشخاص</p>
+                    </div>
+                    <div class="btn-add">
+                        <p class="amount">المبلغ</p>
+                        <span class="amount-on"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-icon">
+                <label for="find">البحث</label>
+                <input type="search" placeholder="البحث بالاسم....." class="search" id="find" onkeyup="searchwithname()">
+            </div>
+
+            <div class="content-table">
+                <table class="list"></table>
+            </div>
+        </div>
+
+        <div class="second-column-of-menue">
+            <div class="name-of-menue">
+                <h3><span><i class="fas fa-file-invoice-dollar"></i></span> ديوني</h3>
+            </div>
+            <p>الرئيسية</p>
+            <p>الديون لي</p>
+            <p>الديون علي</p>
+            <p>الاشخاص</p>
+            <p>العمليات</p>
+        </div>
+
+        <div class="input-form">
+            <div class="modle">
+                <span class="remove">X</span>
+                <input type="text" class="name" placeholder="enter name.....">
+                <input type="number" class="number" placeholder="enter amount....">
+                <select id="select" class="type">
+                    <option value="lend">لك</option>
+                    <option value="borrw">عليك</option>
+                </select>
+                <div class="ok-cansel">
+                    <button class="ok" onclick="getitem()">حفظ</button>
+                    <button class="cansel">الغاء</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="thepessons">
+        <div class="content"></div>
+    </div>
+
+    <div class="navbar">
+        <i class="fas fa-times"></i>
+        <nav>
+            <ul>
+                <li><i class="fas fa-home"></i> الرئيسية</li>
+                <li>الديون لي</li>
+                <li>الديون علي</li>
+                <li>الاشخاص</li>
+                <li>العمليات</li>
+            </ul>
+        </nav>
+    </div>
+
+    <script src="src.js"></script>
+</body>
+</html>
